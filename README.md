@@ -26,6 +26,6 @@ A full-stack Billing and Invoice Management System built with **React**, **Node.
 
 ## ⚙️ Local Setup
 
-1. Clone the repository: `git clone https://github.com`
+1. Clone the repository: `git clone https://github.com is missing /krishnapatelkp/billing-invoice-app.git`
 2. Install backend dependencies (`cd backend && npm install`), configure `PORT`, `DATABASE_URL`, and `JWT_SECRET` in `backend/.env`, and run `node server.js`.
 3. Install frontend dependencies (`cd frontend && npm install`) and run `npm run dev`.

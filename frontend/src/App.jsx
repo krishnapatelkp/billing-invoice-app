@@ -403,6 +403,25 @@ export default function App() {
           </div>
         )}
       </main>
+<footer style={{
+  textAlign: 'center',
+  padding: '24px 16px',
+  marginTop: '40px',
+  borderTop: '1px solid #e2e8f0',
+  color: '#64748b',
+  fontSize: '13px',
+}}>
+  Built by <strong style={{ color: '#0f172a' }}>Krishna Kumar Patel</strong> •{' '}
+  <a
+    href="https://github.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    style={{ color: '#4f46e5', textDecoration: 'none', fontWeight: 500 }}
+  >
+    GitHub (@krishnapatelkp)
+  </a>
+</footer>
+
 
       {/* Payment Modal */}
       {payModal.open && (

@@ -1,5 +1,8 @@
 # 🧾 BillFlow Pro — Full-Stack Billing & Invoice Management System
 
+🔗 **Live Demo:** [https://vercel.app](https://billing-invoice-icuuqk8cs-krishnapatelkp.vercel.app/)  
+*(Note: Hosted on Render's free tier—please allow ~30 seconds for the backend server to wake up on the initial login request.)*
+
 A full-stack Billing and Invoice Management System built with **React**, **Node.js**, **Express**, and **PostgreSQL**. Enables businesses and freelancers to manage clients, generate multi-item GST invoices, export branded PDFs, and track partial or full payments in real time.
 
 ---
@@ -23,6 +26,6 @@ A full-stack Billing and Invoice Management System built with **React**, **Node.
 
 ## ⚙️ Local Setup
 
-1. Clone the repository: `git clone https://github.com`
+1. Clone the repository: `git clone https://github.com/krishnapatelkp/billing-invoice-app.git`
 2. Install backend dependencies (`cd backend && npm install`), configure `PORT`, `DATABASE_URL`, and `JWT_SECRET` in `backend/.env`, and run `node server.js`.
 3. Install frontend dependencies (`cd frontend && npm install`) and run `npm run dev`.
